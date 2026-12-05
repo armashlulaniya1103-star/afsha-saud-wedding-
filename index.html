@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afsha & Saud | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#4b263b,#8c526d,#4b263b);
+  color: #704454;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 12px;
+  overflow-x: hidden;
+}
+
+#petals span {
+  position: fixed;
+  top: -30px;
+  z-index: 0;
+  color: #ffd5e2;
+  pointer-events: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(600deg);
+  }
+}
+
+/* Opening envelope */
+
+.envelope {
+  width: min(420px,94vw);
+  min-height: 350px;
+  background: linear-gradient(145deg,#fff4f6,#f5d8e3);
+  border: 3px solid #d6a1ad;
+  border-radius: 12px;
+  box-shadow: 0 20px 70px #16091488;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-8px); }
+}
+
+.envelope .flower {
+  font-size: 55px;
+  color: #c17a94;
+}
+
+.envelope h1 {
+  font-family: 'Great Vibes',cursive;
+  font-size: 53px;
+  color: #a45270;
+  margin: 12px 0;
+}
+
+.envelope p {
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.open-btn {
+  background: #a64f72;
+  color: white;
+  padding: 13px 27px;
+  border: none;
+  border-radius: 30px;
+  margin-top: 25px;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+/* Main invitation */
+
+.invitation {
+  display: none;
+  position: relative;
+  z-index: 2;
+  width: min(490px,96vw);
+  background: #fff8f5;
+  border: 7px double #d49aa9;
+  outline: 1px solid #f5d0d9;
+  outline-offset: 5px;
+  text-align: center;
+  padding: 35px 23px;
+  box-shadow: 0 20px 80px #16091499;
+  animation: reveal 1.3s ease both;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateX(-65deg) scale(.8);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(900px) rotateX(0) scale(1);
+  }
+}
+
+.corner {
+  position: absolute;
+  font-size: 34px;
+  color: #c77e99;
+}
+
+.top-left { top: 3px; left: 9px; }
+.top-right { top: 3px; right: 9px; }
+.bottom-left { bottom: 3px; left: 9px; }
+.bottom-right { bottom: 3px; right: 9px; }
+
+.small {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #b16b84;
+}
+
+h2 {
+  font-family: 'Great Vibes',cursive;
+  font-size: 66px;
+  font-weight: normal;
+  color: #a34d70;
+  line-height: 1.2;
+}
+
+.and {
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 30px;
+  color: #c38b69;
+}
+
+.message {
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 17px 0;
+}
+
+.decor {
+  color: #c37b94;
+  font-size: 23px;
+  margin: 17px;
+}
+
+.event {
+  background: linear-gradient(135deg,#fce8ed,#f7dce5);
+  border: 1px solid #dda9b8;
+  border-radius: 10px;
+  margin: 15px 0;
+  padding: 17px 8px;
+  transition: .3s;
+}
+
+.event:hover {
+  transform: scale(1.035);
+}
+
+.event h3 {
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 34px;
+  color: #a34d70;
+}
+
+.event .type {
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin: 5px;
+}
+
+.event .time {
+  font-size: 13px;
+  color: #895c6d;
+}
+
+.venue {
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 22px;
+  margin: 12px 0;
+}
+
+.map-btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 19px;
+  border-radius: 25px;
+  background: #a34d70;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.blessings {
+  font-family: 'Cormorant Garamond',serif;
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+.blessings strong {
+  color: #a34d70;
+}
+
+.footer {
+  font-family: 'Great Vibes',cursive;
+  font-size: 33px;
+  color: #a34d70;
+  margin-top: 18px;
+}
+
+.music-btn,.close-btn {
+  padding: 10px 20px;
+  background: #a34d70;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 8px;
+}
+
+.music-btn {
+  font-size: 12px;
+}
+
+@media(max-width:400px) {
+  .invitation { padding: 30px 14px; }
+  h2 { font-size: 56px; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="petals"></div>
+
+<!-- Opening envelope -->
+
+<div class="envelope" id="envelope" onclick="openCard()">
+  <div class="flower">🌸</div>
+  <p>YOU ARE CORDIALLY INVITED TO</p>
+  <h1>Afsha & Saud</h1>
+  <p>A BEAUTIFUL BEGINNING</p>
+  <button class="open-btn">✿ OPEN YOUR INVITATION ✿</button>
+</div>
+
+<!-- Wedding invitation -->
+
+<div class="invitation" id="invitation">
+
+  <span class="corner top-left">❀</span>
+  <span class="corner top-right">❀</span>
+  <span class="corner bottom-left">❀</span>
+  <span class="corner bottom-right">❀</span>
+
+  <p class="small">BISMILLAH IR RAHMAN IR RAHEEM</p>
+
+  <div class="decor">🌸 ❀ 🌸</div>
+
+  <p class="small">WITH THE GRACE OF ALLAH</p>
+
+  <p class="message">
+    Together with their families,<br>
+    joyfully invite you to celebrate<br>
+    their wedding
+  </p>
+
+  <h2>Afsha</h2>
+  <div class="and">&</div>
+  <h2>Saud</h2>
+
+  <div class="decor">━━━━ ❀ ━━━━</div>
+
+  <p class="small">THE WEDDING CELEBRATIONS</p>
+
+  <div class="event">
+    <h3>28 April 2027</h3>
+    <p class="type">🌼 HALDI CEREMONY 🌼</p>
+    <p class="time">Evening · 5:00 PM</p>
+  </div>
+
+  <div class="event">
+    <h3>29 April 2027</h3>
+    <p class="type">♡ NIKAH CEREMONY ♡</p>
+    <p class="time">Evening · 5:30 PM</p>
+  </div>
+
+  <div class="decor">✿ ❀ ✿</div>
+
+  <p class="small">VENUE</p>
+
+  <div class="venue">
+    NJ Agrotourism<br>
+    Palghar, Maharashtra
+  </div>
+
+  <a class="map-btn"
+     href="https://www.google.com/maps/search/?api=1&query=NJ+Agrotourism+Palghar"
+     target="_blank">
+     📍 VIEW VENUE ON MAP
+  </a>
+
+  <div class="decor">🌸 ❀ 🌸</div>
+
+  <p class="small">WITH THE BLESSINGS OF</p>
+
+  <div class="blessings">
+    <strong>Late Gaffarbhai Lulaniya</strong><br>
+    <strong>Late Halubai Lulaniya</strong>
+
+    <br><br>
+
+    <strong>Ashraf Lulaniya</strong><br>
+    <strong>Asma Lulaniya</strong><br>
+    <strong>Armash Lulaniya</strong>
+  </div>
+
+  <div class="decor">✦ ❀ ✦</div>
+
+  <p class="message">
+    Your gracious presence and blessings<br>
+    will make our celebration memorable.
+  </p>
+
+  <div class="footer">With Love & Happiness</div>
+
+  <button class="music-btn" id="musicButton"
+          onclick="toggleMusic(event)">
+    ♫ Play Instrumental Music
+  </button>
+
+  <button class="close-btn" onclick="closeCard(event)">
+    Close Invitation
+  </button>
+
+</div>
+
+<!-- Music file: add music.mp3 to your repository -->
+
+<audio id="weddingMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+// Open invitation
+function openCard() {
+  document.getElementById("envelope").style.display = "none";
+  document.getElementById("invitation").style.display = "block";
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+// Close invitation
+function closeCard(event) {
+  event.stopPropagation();
+  document.getElementById("invitation").style.display = "none";
+  document.getElementById("envelope").style.display = "flex";
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
+
+// Background music controls
+const music = document.getElementById("weddingMusic");
+const musicButton = document.getElementById("musicButton");
+
+async function toggleMusic(event) {
+  event.stopPropagation();
+
+  if (music.paused) {
+    try {
+      await music.play();
+      musicButton.innerHTML = "♫ Pause Music";
+    } catch (error) {
+      musicButton.innerHTML = "Music unavailable - check music.mp3";
+    }
+  } else {
+    music.pause();
+    musicButton.innerHTML = "♫ Play Instrumental Music";
+  }
+}
+
+// Floating pink petals
+const petals = document.getElementById("petals");
+
+for (let i = 0; i < 25; i++) {
+  const petal = document.createElement("span");
+  petal.innerHTML = ["✿","❀","🌸"][i % 3];
+
+  petal.style.left = Math.random() * 100 + "vw";
+  petal.style.animationDuration =
+    (6 + Math.random() * 10) + "s";
+  petal.style.animationDelay =
+    (Math.random() * 10) + "s";
+  petal.style.fontSize =
+    (12 + Math.random() * 17) + "px";
+
+  petals.appendChild(petal);
+}
+
+</script>
+
+</body>
+</html>
